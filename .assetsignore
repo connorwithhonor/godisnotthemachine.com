@@ -1,0 +1,7 @@
+.git
+.github
+CLAUDE.md
+README*
+netlify.toml
+wrangler.jsonc
+.assetsignore
