@@ -1,5 +1,6 @@
 .git
 .github
+.wrangler
 CLAUDE.md
 README*
 netlify.toml
